@@ -1,0 +1,16 @@
+name: Modelleri yükle
+on:
+  push:
+    paths: [modeller.json, yukle.py, .github/workflows/yukle.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  yukle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 yukle.py
+        env:
+          GH_TOKEN: ${{ github.token }}
