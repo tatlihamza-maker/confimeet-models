@@ -19,7 +19,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -f rapor.md ]; then gh issue create --title "Model denetimi $(date +%F)" --body-file rapor.md; rm rapor.md; fi
+          if [ -f rapor.md ]; then
+            # Aynı bulgu için açık bildirim varsa yenisi açılmaz
+            if [ "$(gh issue list --state open --limit 1 --json body -q '.[0].body')" != "$(cat rapor.md)" ]; then gh issue create --title "Model denetimi $(date +%F)" --body-file rapor.md; fi
+            rm rapor.md
+          fi
           git add bilinen.json
           if ! git diff --cached --quiet; then
             git -c user.name=denetim -c user.email=denetim@users.noreply.github.com commit -qm "Bilinen modeller güncellendi" && git push -q
