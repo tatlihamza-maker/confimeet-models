@@ -9,6 +9,12 @@
    "sha256": "3bbd6af6e175fec302cf1a0ebbbf13a0dd15a446215e20abec980042d9f27415"
   },
   {
+   "ad": "gemma-4-E4B-it.litertlm",
+   "adres": "https://huggingface.co/litert-community/gemma-4-E4B-it-litert-lm/resolve/b36a48015f01c40eb6f973fc4dd3b7e67d1f734e/gemma-4-E4B-it.litertlm",
+   "boyut": 3486040064,
+   "sha256": "5fe10535721076d52470ace26f54952b1648fbbaf5e56f707e5432a74dc5bd1d"
+  },
+  {
    "ad": "pyannote-segmentation-3-0.onnx",
    "adres": "https://huggingface.co/csukuangfj/sherpa-onnx-pyannote-segmentation-3-0/resolve/9403a6902bb58e3d5ae8c7e77c3422de279db2e0/model.onnx",
    "boyut": 5992913,

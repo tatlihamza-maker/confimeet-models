@@ -6,6 +6,7 @@ Files are in the [`modeller`](../../releases/tag/modeller) release. Files over 1
 | Model | Author | License | Source |
 |---|---|---|---|
 | Gemma 4 E2B (LiteRT-LM) | Google DeepMind, litert-community | Apache-2.0 | https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm |
+| Gemma 4 E4B (LiteRT-LM) | Google DeepMind, litert-community | Apache-2.0 | https://huggingface.co/litert-community/gemma-4-E4B-it-litert-lm |
 | Whisper large-v3-turbo and small (ONNX) | OpenAI; ONNX export by k2-fsa | MIT | https://huggingface.co/csukuangfj/sherpa-onnx-whisper-turbo |
 | Whisper large-v3-turbo (LiteRT) | OpenAI; conversion by edkief | MIT | https://huggingface.co/edkief/whisper-large-v3-turbo-litert |
 | pyannote segmentation 3.0 (ONNX) | Hervé Bredin, CNRS | MIT | https://huggingface.co/pyannote/segmentation-3.0 |
